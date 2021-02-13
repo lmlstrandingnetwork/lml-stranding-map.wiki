@@ -4,7 +4,7 @@ The backend API is an Express server that is deployed with Firebase Functions. A
 
 ***
 
-### /firebaseupload
+## /firebaseupload
 Writes stranding records provided in request body to firebase database.
 
 
