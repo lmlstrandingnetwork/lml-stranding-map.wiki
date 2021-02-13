@@ -20,10 +20,10 @@ Writes stranding records provided in request body to firebase database.
 **Clients (who uses this endpoint):**
 
 * `/src/Components/UploadPopup.js`
-  *  uploadFeatureCollection() makes the call to api.uploadData()
+  *  `uploadFeatureCollection()` makes the call to `api.uploadData()`
 
 * `/src/api.js`
-  * uploadData() makes POST request to https://us-central1-lml-stranding-map.cloudfunctions.net/api/firebaseupload  with data as the request body
+  * `uploadData()` makes POST request to `https://us-central1-lml-stranding-map.cloudfunctions.net/api/firebaseupload`  with data as the request body
 
 ## /algoliasearch
 Takes filter parameters in the request body and performs a search on the algolia index with those parameters, returns search results. 
@@ -45,10 +45,10 @@ A javascript object containing the following attributes:
 **Clients (who uses this endpoint):**
 
 * `/src/Components/Filter.js`
-  *  getResults() constructs the data object and calls api.searchAlgolia(data)
+  *  `getResults()` constructs the data object and calls `api.searchAlgolia(data)`
 
 * `/src/api.js`
-  * searchAlgolia(data) makes a POST request to https://us-central1-lml-stranding-map.cloudfunctions.net/api/algoliasearch with data as the request body.
+  * `searchAlgolia(data)` makes a POST request to `https://us-central1-lml-stranding-map.cloudfunctions.net/api/algoliasearch` with data as the request body.
 
 ## /hello
 Returns ‘Hello from Firebase!’. Used for testing.
