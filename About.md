@@ -5,6 +5,7 @@ To drive many of its research projects, the UCSC Long Marine Lab (LML) collects 
 The stranding map is a web application to visualize marine mammal strandings of Santa Cruz county. This tool’s features include multi-attribute filtering, marker clustering, heatmap layer, time series animation, and data upload. This allows both the Long Marine Lab and the public to look at stranding data in a more intuitive and effective way.
 
 ## Approach
+
 * **Firebase** stores the stranding data. This can be updated easily when new strandings are reported.
 * **Mapbox** displays all the marine mammal strandings on the map with their GPS coordinates and creates the heatmap view.
 * **Algolia** allows us to achieve fast multi-attribute querying for the filter.
