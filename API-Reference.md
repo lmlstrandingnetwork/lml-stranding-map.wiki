@@ -53,3 +53,13 @@ A javascript object containing the following attributes:
 
 * `/src/api.js`
   * searchAlgolia(data) makes a POST request to https://us-central1-lml-stranding-map.cloudfunctions.net/api/algoliasearch with data as the request body.
+
+***
+
+## /hello
+Returns ‘Hello from Firebase!’. Used for testing.
+
+**URL:** `https://us-central1-lml-stranding-map.cloudfunctions.net/api/hello`
+
+**Method:**  GET
+
