@@ -1,4 +1,4 @@
-These functions let us keep the Algolia index up to date with the database. Any changes made to the database trigger one of the three functions, which performs the same operation to the Algolia index. Since the reports are read from Algolia, not Firebase Database, we need to make sure the Algolia index is in sync with the database.
+These functions let us keep the Algolia index up to date with the database. Any changes made to the database trigger one of the three functions, which performs the corresponding operation on the Algolia index. Since the reports are read from Algolia, not Firebase Database, we need to make sure the Algolia index is in sync with the database.
 
 
 * **databaseOnCreate**
