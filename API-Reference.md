@@ -2,7 +2,6 @@ https://us-central1-lml-stranding-map.cloudfunctions.net/api
 
 The backend API is an Express server that is deployed with Firebase Functions. Although it appears on the Firebase console, its endpoints are not listed as Functions.
 
-***
 
 ## /firebaseupload
 Writes stranding records provided in request body to firebase database.
@@ -25,9 +24,6 @@ Writes stranding records provided in request body to firebase database.
 
 * `/src/api.js`
   * uploadData() makes POST request to https://us-central1-lml-stranding-map.cloudfunctions.net/api/firebaseupload  with data as the request body
-
-
-***
 
 ## /algoliasearch
 Takes filter parameters in the request body and performs a search on the algolia index with those parameters, returns search results. 
@@ -53,8 +49,6 @@ A javascript object containing the following attributes:
 
 * `/src/api.js`
   * searchAlgolia(data) makes a POST request to https://us-central1-lml-stranding-map.cloudfunctions.net/api/algoliasearch with data as the request body.
-
-***
 
 ## /hello
 Returns ‘Hello from Firebase!’. Used for testing.
